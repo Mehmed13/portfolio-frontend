@@ -177,7 +177,7 @@ const Home = () => {
       <nav className="fixed top-0 w-full z-50 bg-gray-900/80 backdrop-blur-sm border-b border-gray-800">
         <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
           <div className="text-xl font-bold bg-gradient-to-r from-orange-400 to-pink-400 bg-clip-text text-transparent">
-            f.m
+            Portfolio
           </div>
           <div className="hidden md:flex space-x-8">
             <a href="#home" className="hover:text-orange-400 transition-colors">Home</a>
@@ -355,7 +355,7 @@ const Home = () => {
             <a href="mailto:fadhil3311@gmail.com"
               className="inline-flex items-center space-x-2 text-orange-400 hover:text-orange-300 transition-colors">
               <Mail className="w-5 h-5" />
-              <span>fadhil3311@gmail.com</span>
+              <span>fadhil133113@gmail.com</span>
             </a>
           </div>
 
